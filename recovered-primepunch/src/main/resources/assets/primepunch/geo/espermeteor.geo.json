@@ -1,0 +1,48 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.espermeteor",
+				"texture_width": 512,
+				"texture_height": 512,
+				"visible_bounds_width": 7,
+				"visible_bounds_height": 11,
+				"visible_bounds_offset": [0, 3.5, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0.5, -0.5, 0.5],
+					"cubes": [
+						{"origin": [-30, -31, -30], "size": [61, 61, 61], "uv": [183, 204]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone",
+					"pivot": [0.5, 27.5, 0.5],
+					"cubes": [
+						{"origin": [-30, 29, -30], "size": [61, 105, 61], "uv": [0, 99]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "bone",
+					"pivot": [0.5, 28.5, 0.5],
+					"cubes": [
+						{"origin": [-30, 29, -30], "size": [61, 105, 61], "uv": [0, 99]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone",
+					"pivot": [-2.5, 19, -0.5],
+					"cubes": [
+						{"origin": [-42, 10, -41], "size": [79, 18, 81], "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}

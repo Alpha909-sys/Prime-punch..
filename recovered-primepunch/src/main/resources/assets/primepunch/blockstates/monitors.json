@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "primepunch:block/monitors"
+    },
+    "facing=east": {
+      "model": "primepunch:block/monitors",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "primepunch:block/monitors",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "primepunch:block/monitors",
+      "y": 270
+    }
+  }
+}

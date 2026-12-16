@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "primepunch:block/cash_register"
+    },
+    "facing=east": {
+      "model": "primepunch:block/cash_register",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "primepunch:block/cash_register",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "primepunch:block/cash_register",
+      "y": 270
+    }
+  }
+}

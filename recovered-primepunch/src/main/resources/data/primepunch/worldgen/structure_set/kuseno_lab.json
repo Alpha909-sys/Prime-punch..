@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "primepunch:kuseno_lab",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 30,
+    "separation": 11,
+    "salt": 1191072969
+  }
+}

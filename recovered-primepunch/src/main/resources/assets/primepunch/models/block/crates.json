@@ -1,0 +1,9 @@
+{
+  "parent": "primepunch:custom/crates",
+  "textures": {
+    "all": "primepunch:block/crates",
+    "particle": "primepunch:block/crates",
+    "0": "primepunch:block/crates"
+  },
+  "render_type": "solid"
+}

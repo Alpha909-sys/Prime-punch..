@@ -1,0 +1,9 @@
+{
+  "parent": "primepunch:custom/generator",
+  "textures": {
+    "all": "primepunch:block/generator",
+    "particle": "primepunch:block/generator",
+    "0": "primepunch:block/generator"
+  },
+  "render_type": "solid"
+}

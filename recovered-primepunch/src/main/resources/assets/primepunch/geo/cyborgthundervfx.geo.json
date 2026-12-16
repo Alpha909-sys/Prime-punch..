@@ -1,0 +1,45 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.cyborgthundervfx",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 7,
+				"visible_bounds_offset": [0, -1.5, 0]
+			},
+			"bones": [
+				{
+					"name": "bone4",
+					"pivot": [0, -13, 0]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone4",
+					"pivot": [0.5, -55, 0.5],
+					"cubes": [
+						{"origin": [-8, -84, -8], "size": [17, 58, 17], "uv": [0, 42]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone4",
+					"pivot": [0.5, 4, -17],
+					"cubes": [
+						{"origin": [-31, -3, -17], "size": [63, 14, 0], "uv": [51, 42]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "bone4",
+					"pivot": [0.5, -9, 0],
+					"cubes": [
+						{"origin": [-17, -13, -17], "size": [35, 8, 34], "pivot": [0.5, -9, 0], "rotation": [0, 0, -180], "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "spawners": {
+    "type": "primepunch:speed_o_sound_sonic",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

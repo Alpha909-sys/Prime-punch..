@@ -1,0 +1,9 @@
+{
+  "parent": "primepunch:custom/monitors",
+  "textures": {
+    "all": "primepunch:block/monitors",
+    "particle": "primepunch:block/monitors",
+    "0": "primepunch:block/monitors"
+  },
+  "render_type": "cutout"
+}

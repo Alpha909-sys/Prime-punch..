@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "primepunch:speed_o_sound_sonic_style"
+    },
+    "title": {
+      "translate": "advancements.ninja_training.title"
+    },
+    "description": {
+      "translate": "advancements.ninja_training.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ninja_training": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "primepunch:born_into_a_world"
+}

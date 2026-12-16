@@ -1,0 +1,7 @@
+{
+  "parent": "primepunch:custom/sonicsword",
+  "textures": {
+    "0": "primepunch:block/sonicsword",
+    "particle": "primepunch:item/ratstick"
+  }
+}
