@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "primepunch:human_1"
+    },
+    "title": {
+      "translate": "advancements.human_training.title"
+    },
+    "description": {
+      "translate": "advancements.human_training.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "human_training": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "primepunch:born_into_a_world"
+}

@@ -1,0 +1,48 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.network.chat.Component
+ *  net.minecraft.world.InteractionHand
+ *  net.minecraft.world.InteractionResultHolder
+ *  net.minecraft.world.entity.Entity
+ *  net.minecraft.world.entity.player.Player
+ *  net.minecraft.world.item.Item
+ *  net.minecraft.world.item.Item$Properties
+ *  net.minecraft.world.item.ItemStack
+ *  net.minecraft.world.item.Rarity
+ *  net.minecraft.world.item.TooltipFlag
+ *  net.minecraft.world.level.Level
+ */
+package net.mcreator.primepunch.item;
+
+import java.util.List;
+import net.mcreator.primepunch.procedures.DragonlvrcProcedure;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.level.Level;
+
+public class DragonLevelThreatCardItem
+extends Item {
+    public DragonLevelThreatCardItem() {
+        super(new Item.Properties().m_41487_(64).m_41497_(Rarity.EPIC));
+    }
+
+    public void m_7373_(ItemStack itemstack, Level world, List<Component> list, TooltipFlag flag) {
+        super.m_7373_(itemstack, world, list, flag);
+    }
+
+    public InteractionResultHolder<ItemStack> m_7203_(Level world, Player entity, InteractionHand hand) {
+        InteractionResultHolder ar = super.m_7203_(world, entity, hand);
+        DragonlvrcProcedure.execute((Entity)entity);
+        return ar;
+    }
+}
+

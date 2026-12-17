@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "primepunch:esper_1"
+    },
+    "title": {
+      "translate": "advancements.esper_training.title"
+    },
+    "description": {
+      "translate": "advancements.esper_training.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "esper_training": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "primepunch:born_into_a_world"
+}

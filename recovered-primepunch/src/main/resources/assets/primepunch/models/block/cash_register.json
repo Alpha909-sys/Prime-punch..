@@ -1,0 +1,9 @@
+{
+  "parent": "primepunch:custom/cashregister",
+  "textures": {
+    "all": "primepunch:block/cashregister",
+    "particle": "primepunch:block/cashregister",
+    "0": "primepunch:block/cashregister"
+  },
+  "render_type": "solid"
+}

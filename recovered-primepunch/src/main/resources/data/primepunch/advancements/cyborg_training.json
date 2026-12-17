@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "primepunch:cyborg_1"
+    },
+    "title": {
+      "translate": "advancements.cyborg_training.title"
+    },
+    "description": {
+      "translate": "advancements.cyborg_training.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "cyborg_training": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "primepunch:born_into_a_world"
+}

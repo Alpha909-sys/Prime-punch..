@@ -1,0 +1,59 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.cyborgkickvfx",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 22,
+				"visible_bounds_height": 6,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0, 0, 20],
+					"cubes": [
+						{"origin": [-25, -24, 20], "size": [50, 48, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone2",
+					"pivot": [12, 4.5, -35],
+					"cubes": [
+						{"origin": [7, 4, -35], "size": [10, 43, 0], "uv": [58, 48]}
+					]
+				},
+				{
+					"name": "bone3",
+					"pivot": [12, 3.5, -35],
+					"cubes": [
+						{"origin": [7, -39, -35], "size": [10, 43, 0], "uv": [58, 48]}
+					]
+				},
+				{
+					"name": "bone4",
+					"pivot": [0, 3.5, -35],
+					"cubes": [
+						{"origin": [-5, -39, -35], "size": [10, 43, 0], "uv": [58, 48]}
+					]
+				},
+				{
+					"name": "bone5",
+					"pivot": [0, 4.5, -35],
+					"cubes": [
+						{"origin": [-5, 4, -35], "size": [10, 43, 0], "uv": [58, 48]}
+					]
+				},
+				{
+					"name": "bone6",
+					"pivot": [0, 0.5, -14.5],
+					"cubes": [
+						{"origin": [-5, -4, -24], "size": [10, 9, 19], "uv": [0, 48]}
+					]
+				}
+			]
+		}
+	]
+}

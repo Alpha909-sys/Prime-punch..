@@ -1,0 +1,322 @@
+{
+  "hardpunch": {
+    "sounds": [
+      {
+        "name": "primepunch:hardpunch",
+        "stream": false
+      }
+    ]
+  },
+  "uppercut": {
+    "sounds": [
+      {
+        "name": "primepunch:uppercut",
+        "stream": false
+      }
+    ]
+  },
+  "crumble": {
+    "sounds": [
+      {
+        "name": "primepunch:rockcrumble",
+        "stream": false
+      }
+    ]
+  },
+  "rapidpunch": {
+    "sounds": [
+      {
+        "name": "primepunch:rapidpunches",
+        "stream": false
+      }
+    ]
+  },
+  "dropkick": {
+    "sounds": [
+      {
+        "name": "primepunch:dropkicksfx",
+        "stream": false
+      }
+    ]
+  },
+  "esperpush": {
+    "sounds": [
+      {
+        "name": "primepunch:esperpush",
+        "stream": false
+      }
+    ]
+  },
+  "esperboom": {
+    "sounds": [
+      {
+        "name": "primepunch:esperboom",
+        "stream": false
+      }
+    ]
+  },
+  "esperthud": {
+    "sounds": [
+      {
+        "name": "primepunch:esperthud",
+        "stream": false
+      }
+    ]
+  },
+  "espertarget": {
+    "sounds": [
+      {
+        "name": "primepunch:espertarget",
+        "stream": false
+      }
+    ]
+  },
+  "espermeteorpull": {
+    "sounds": [
+      {
+        "name": "primepunch:espermeteorpull",
+        "stream": false
+      }
+    ]
+  },
+  "meteorkaboom": {
+    "sounds": [
+      {
+        "name": "primepunch:meterkaboom",
+        "stream": false
+      }
+    ]
+  },
+  "cyborgdropkick": {
+    "sounds": [
+      {
+        "name": "primepunch:cyborgdropkick",
+        "stream": false
+      }
+    ]
+  },
+  "cyborgshifting": {
+    "sounds": [
+      {
+        "name": "primepunch:cyborgshifting",
+        "stream": false
+      }
+    ]
+  },
+  "blitzshot": {
+    "sounds": [
+      {
+        "name": "primepunch:blitzshot",
+        "stream": false
+      }
+    ]
+  },
+  "cyborglaunch": {
+    "sounds": [
+      {
+        "name": "primepunch:cyborglaunch",
+        "stream": false
+      }
+    ]
+  },
+  "cyborgthunderkick": {
+    "sounds": [
+      {
+        "name": "primepunch:cyborgthunderkick",
+        "stream": false
+      }
+    ]
+  },
+  "cyborglasersfx": {
+    "sounds": [
+      {
+        "name": "primepunch:cyborglasersound",
+        "stream": false
+      }
+    ]
+  },
+  "machinblows": {
+    "sounds": [
+      {
+        "name": "primepunch:machinegunblows",
+        "stream": false
+      }
+    ]
+  },
+  "incinerate1": {
+    "sounds": [
+      {
+        "name": "primepunch:incinerate",
+        "stream": false
+      }
+    ]
+  },
+  "incinerate2": {
+    "sounds": [
+      {
+        "name": "primepunch:incprepare",
+        "stream": false
+      }
+    ]
+  },
+  "sonicbass": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicbass",
+        "stream": false
+      }
+    ]
+  },
+  "sonicfinalslice": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicfinalslice",
+        "stream": false
+      }
+    ]
+  },
+  "sonicfourfold": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicfourfold",
+        "stream": false
+      }
+    ]
+  },
+  "soniclaunch": {
+    "sounds": [
+      {
+        "name": "primepunch:soniclaunch",
+        "stream": false
+      }
+    ]
+  },
+  "sonicrapidslice": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicrapidslice",
+        "stream": false
+      }
+    ]
+  },
+  "sonicslice": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicslice",
+        "stream": false
+      }
+    ]
+  },
+  "sonicslice2": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicslice2",
+        "stream": false
+      }
+    ]
+  },
+  "sonicslice3": {
+    "sounds": [
+      {
+        "name": "primepunch:sonicslice3",
+        "stream": false
+      }
+    ]
+  },
+  "soniculttheme": {
+    "sounds": [
+      {
+        "name": "primepunch:soniculttheme",
+        "stream": false
+      }
+    ]
+  },
+  "esperult": {
+    "sounds": [
+      {
+        "name": "primepunch:espertheme",
+        "stream": false
+      }
+    ]
+  },
+  "genosult": {
+    "sounds": [
+      {
+        "name": "primepunch:genosult",
+        "stream": false
+      }
+    ]
+  },
+  "humanult": {
+    "sounds": [
+      {
+        "name": "primepunch:humanult",
+        "stream": false
+      }
+    ]
+  },
+  "omnifinish": {
+    "sounds": [
+      {
+        "name": "primepunch:omnikaboom",
+        "stream": false
+      }
+    ]
+  },
+  "omnijumping": {
+    "sounds": [
+      {
+        "name": "primepunch:omnijumping",
+        "stream": false
+      }
+    ]
+  },
+  "omnitheme": {
+    "sounds": [
+      {
+        "name": "primepunch:omnitheme",
+        "stream": false
+      }
+    ]
+  },
+  "srspunch1": {
+    "sounds": [
+      {
+        "name": "primepunch:seriouspunch1",
+        "stream": false
+      }
+    ]
+  },
+  "srswind": {
+    "sounds": [
+      {
+        "name": "primepunch:windsrs",
+        "stream": false
+      }
+    ]
+  },
+  "opmknuckle": {
+    "sounds": [
+      {
+        "name": "primepunch:knucklecrack",
+        "stream": false
+      }
+    ]
+  },
+  "opmnormal": {
+    "sounds": [
+      {
+        "name": "primepunch:normalpunch",
+        "stream": false
+      }
+    ]
+  },
+  "opmbarage": {
+    "sounds": [
+      {
+        "name": "primepunch:saitamabararge",
+        "stream": false
+      }
+    ]
+  }
+}

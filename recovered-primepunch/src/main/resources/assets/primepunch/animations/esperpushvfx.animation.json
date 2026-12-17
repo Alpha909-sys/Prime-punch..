@@ -1,0 +1,63 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1.25,
+			"bones": {
+				"bone": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 47.5]
+						},
+						"0.7083": {
+							"vector": [0, 0, 120]
+						}
+					},
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 27]
+						},
+						"0.7083": {
+							"vector": [0, 0, -56],
+							"easing": "easeOutQuint"
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [1.6, 1.4, 0.2]
+						},
+						"0.7083": {
+							"vector": [0, 0, 4.5],
+							"easing": "easeOutQuart"
+						}
+					}
+				},
+				"bone6": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.5": {
+							"vector": [0, 0, -96],
+							"easing": "easeOutQuart"
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [0.8, 0.8, 0]
+						},
+						"0.5": {
+							"vector": [3.2, 3.3, 22.6],
+							"easing": "easeOutQuart"
+						},
+						"0.7083": {
+							"vector": [0, 0, 22.6]
+						}
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

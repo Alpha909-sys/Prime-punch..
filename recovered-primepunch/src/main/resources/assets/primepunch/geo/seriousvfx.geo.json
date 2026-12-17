@@ -1,0 +1,101 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.seriousvfx",
+				"texture_width": 1024,
+				"texture_height": 1024,
+				"visible_bounds_width": 68,
+				"visible_bounds_height": 19.5,
+				"visible_bounds_offset": [0, 9.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone11",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "bone10",
+					"parent": "bone11",
+					"pivot": [-84, 56, -383.5],
+					"cubes": [
+						{"origin": [-84, 0, -549], "size": [0, 112, 331], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone9",
+					"parent": "bone11",
+					"pivot": [85, 56, -383.5],
+					"cubes": [
+						{"origin": [85, 0, -549], "size": [0, 112, 331], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "bone11",
+					"pivot": [36, 56, -383.5],
+					"cubes": [
+						{"origin": [36, 0, -549], "size": [0, 112, 331], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone11",
+					"pivot": [-35, 56, -383.5],
+					"cubes": [
+						{"origin": [-35, 0, -549], "size": [0, 112, 331], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone8",
+					"parent": "bone11",
+					"pivot": [0, 56, 151],
+					"cubes": [
+						{"origin": [-173, 0, 151], "size": [346, 112, 0], "uv": [0, 443]}
+					]
+				},
+				{
+					"name": "bone6",
+					"parent": "bone11",
+					"pivot": [0, 56, 70],
+					"cubes": [
+						{"origin": [-173, 0, 70], "size": [346, 112, 0], "uv": [0, 443]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone11",
+					"pivot": [0, 56, -79],
+					"cubes": [
+						{"origin": [-173, 0, -79], "size": [346, 112, 0], "uv": [0, 443]}
+					]
+				},
+				{
+					"name": "bone7",
+					"parent": "bone11",
+					"pivot": [0, 143.5, 185],
+					"cubes": [
+						{"origin": [-173, 0, 185], "size": [346, 287, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone5",
+					"parent": "bone11",
+					"pivot": [0, 143.5, 114],
+					"cubes": [
+						{"origin": [-173, 0, 114], "size": [346, 287, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "bone11",
+					"pivot": [0, 143.5, 0],
+					"cubes": [
+						{"origin": [-173, 0, 0], "size": [346, 287, 0], "uv": [0, 0]}
+					]
+				}
+			]
+		}
+	]
+}

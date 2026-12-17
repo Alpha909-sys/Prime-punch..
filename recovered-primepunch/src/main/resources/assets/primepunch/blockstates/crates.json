@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "primepunch:block/crates"
+    },
+    "facing=east": {
+      "model": "primepunch:block/crates",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "primepunch:block/crates",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "primepunch:block/crates",
+      "y": 270
+    }
+  }
+}

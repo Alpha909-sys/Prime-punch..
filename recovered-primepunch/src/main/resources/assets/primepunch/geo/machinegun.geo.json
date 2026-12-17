@@ -1,0 +1,103 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.machinegun",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 44,
+				"visible_bounds_height": 4.5,
+				"visible_bounds_offset": [0, 1.75, 0]
+			},
+			"bones": [
+				{
+					"name": "Head",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "bone2",
+					"parent": "Head",
+					"pivot": [1.5, 2.5, -70],
+					"cubes": [
+						{"origin": [-6, -5, -118], "size": [15, 15, 48], "uv": [0, 0]},
+						{"origin": [-6, -5, -166], "size": [15, 15, 48], "uv": [0, 0]},
+						{"origin": [-6, -5, -262], "size": [15, 15, 48], "uv": [0, 0]},
+						{"origin": [-6, -5, -214], "size": [15, 15, 48], "uv": [0, 0]},
+						{"origin": [-6, -5, -358], "size": [15, 15, 48], "uv": [0, 0]},
+						{"origin": [-6, -5, -310], "size": [15, 15, 48], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "Head",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "bone4",
+					"parent": "bone3",
+					"pivot": [0.5, 2.5, -4.5],
+					"cubes": [
+						{"origin": [-2, 0, -15], "size": [5, 5, 21], "uv": [78, 0]}
+					]
+				},
+				{
+					"name": "bone5",
+					"parent": "bone3",
+					"pivot": [0.5, 2.5, -4.5],
+					"cubes": [
+						{"origin": [-2, 0, -15], "size": [5, 5, 21], "uv": [78, 0]}
+					]
+				},
+				{
+					"name": "bone6",
+					"parent": "bone3",
+					"pivot": [0.5, 2.5, -4.5],
+					"cubes": [
+						{"origin": [-2, 0, -15], "size": [5, 5, 21], "uv": [78, 0]}
+					]
+				},
+				{
+					"name": "bone7",
+					"parent": "bone3",
+					"pivot": [0.5, 2.5, -4.5],
+					"cubes": [
+						{"origin": [-2, 0, -15], "size": [5, 5, 21], "uv": [78, 0]}
+					]
+				},
+				{
+					"name": "bone8",
+					"parent": "bone3",
+					"pivot": [0, 2.5, 12],
+					"cubes": [
+						{"origin": [-6.5, -4, 12], "size": [13, 13, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone9",
+					"parent": "bone3",
+					"pivot": [0, 2.5, 12],
+					"cubes": [
+						{"origin": [-6.5, -4, 12], "size": [13, 13, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone10",
+					"parent": "bone3",
+					"pivot": [0, 2.5, 12],
+					"cubes": [
+						{"origin": [-6.5, -4, 12], "size": [13, 13, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone11",
+					"parent": "Head",
+					"pivot": [1.5, 28.5, -75.5],
+					"cubes": [
+						{"origin": [-11, 16, -92], "size": [25, 25, 17], "uv": [0, 63]}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "primepunch:custom/repairchair",
+  "textures": {
+    "all": "primepunch:block/repairchair",
+    "particle": "primepunch:block/repairchair",
+    "0": "primepunch:block/repairchair"
+  },
+  "render_type": "solid"
+}

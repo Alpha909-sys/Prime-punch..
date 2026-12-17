@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "primepunch:esper_2"
+    },
+    "title": {
+      "translate": "advancements.esp_advancing.title"
+    },
+    "description": {
+      "translate": "advancements.esp_advancing.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "esp_advancing": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "primepunch:esper_advancing"
+}

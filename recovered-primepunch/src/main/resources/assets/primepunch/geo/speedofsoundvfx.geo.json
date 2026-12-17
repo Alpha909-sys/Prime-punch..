@@ -1,0 +1,92 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.speedofsoundvfx",
+				"texture_width": 256,
+				"texture_height": 256,
+				"visible_bounds_width": 30,
+				"visible_bounds_height": 6,
+				"visible_bounds_offset": [0, 2, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [0, 0, 0]
+				},
+				{
+					"name": "bone7",
+					"parent": "bone",
+					"pivot": [0, 0, -2],
+					"cubes": [
+						{"origin": [-11, -11, -2], "size": [22, 22, 0], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone6",
+					"parent": "bone",
+					"pivot": [0, 0, -55.5],
+					"cubes": [
+						{"origin": [-7, -7, -59], "size": [14, 14, 51], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "bone",
+					"pivot": [0, 0, -181],
+					"cubes": [
+						{"origin": [0, -9, -181], "size": [0, 18, 42], "pivot": [0, 0, -160], "rotation": [0, 0, 90], "uv": [0, 51]},
+						{"origin": [0, -9, -181], "size": [0, 18, 42], "uv": [0, 51]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "bone",
+					"pivot": [0, 0.5, -136.5],
+					"cubes": [
+						{"origin": [0, -21, -137], "size": [0, 43, 22], "uv": [84, 71]},
+						{"origin": [-5, -21, -137], "size": [10, 43, 0], "uv": [79, 0]}
+					]
+				},
+				{
+					"name": "bone9",
+					"parent": "bone",
+					"pivot": [0, 46.5, -136.5],
+					"cubes": [
+						{"origin": [0, 25, -137], "size": [0, 43, 22], "uv": [84, 71]},
+						{"origin": [-5, 25, -137], "size": [10, 43, 0], "uv": [79, 0]}
+					]
+				},
+				{
+					"name": "bone8",
+					"parent": "bone",
+					"pivot": [0, 0, -86.5],
+					"cubes": [
+						{"origin": [0, -7, -112], "size": [0, 14, 51], "uv": [0, 28]}
+					]
+				},
+				{
+					"name": "bone5",
+					"parent": "bone",
+					"pivot": [0, 11, -107.72243],
+					"cubes": [
+						{"origin": [0, 10, -112], "size": [0, 14, 51], "pivot": [0, 17, -112.5], "rotation": [0, -7.5, 0], "uv": [0, 14]},
+						{"origin": [0, 10, -112], "size": [0, 14, 51], "pivot": [0, 17, -112.5], "rotation": [0, 7.5, 0], "uv": [0, 14]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "bone",
+					"pivot": [-2, 11, -217.5],
+					"cubes": [
+						{"origin": [7, 10, -261], "size": [0, 14, 51], "pivot": [-18, 17, -218.5], "rotation": [0, -90, 0], "uv": [0, 14]},
+						{"origin": [-26, 10, -244], "size": [0, 14, 51], "uv": [0, 14]},
+						{"origin": [22, 10, -267], "size": [0, 14, 51], "pivot": [9.5, 17, -229], "rotation": [0, 90, 0], "uv": [0, 14]},
+						{"origin": [-3, 10, -267], "size": [0, 14, 51], "pivot": [9.5, 17, -229], "rotation": [-180, 0, 180], "uv": [0, 14]}
+					]
+				}
+			]
+		}
+	]
+}
